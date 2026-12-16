@@ -1,0 +1,13 @@
+1,000,000 keys, shuffled (seed 42)
+plain tree, best shape:  20 floors
+B-tree,  4 keys a tray:  11 floors
+B-tree, 99 keys a tray:   4 floors
+most keys a full tree holds:
+  order 5, 1 floor: 4 keys (1 tray on the bottom floor)
+  order 5, 2 floors: 24 keys (5 trays on the bottom floor)
+  order 5, 3 floors: 124 keys (25 trays on the bottom floor)
+  order 5, 4 floors: 624 keys (125 trays on the bottom floor)
+  order 100, 1 floor: 99 keys (1 tray on the bottom floor)
+  order 100, 2 floors: 9,999 keys (100 trays on the bottom floor)
+  order 100, 3 floors: 999,999 keys (10,000 trays on the bottom floor)
+  order 100, 4 floors: 99,999,999 keys (1,000,000 trays on the bottom floor)

@@ -1,0 +1,4 @@
+memory: [10 20 30 40 50]  left: [10 20]  right: [40 50]
+insert 25 left: [10 20 25 40 50]  left: [10 20 25]  right: [40 50]
+insert 5 left:  [5 10 20 25 50]  left: [5 10 20 25]  right: [25 50]
+with Clone:      left: [5 10 20 25]  right: [40 50]

@@ -1,0 +1,696 @@
+{
+ "name": "ch8-bplus",
+ "order": 5,
+ "max_keys": 4,
+ "steps": [
+  {
+   "op": "insert",
+   "key": 10,
+   "after": {
+    "id": 1,
+    "keys": [
+     10
+    ],
+    "kids": [],
+    "leaf": true,
+    "next": null
+   }
+  },
+  {
+   "op": "insert",
+   "key": 20,
+   "after": {
+    "id": 1,
+    "keys": [
+     10,
+     20
+    ],
+    "kids": [],
+    "leaf": true,
+    "next": null
+   }
+  },
+  {
+   "op": "insert",
+   "key": 30,
+   "after": {
+    "id": 1,
+    "keys": [
+     10,
+     20,
+     30
+    ],
+    "kids": [],
+    "leaf": true,
+    "next": null
+   }
+  },
+  {
+   "op": "insert",
+   "key": 40,
+   "after": {
+    "id": 1,
+    "keys": [
+     10,
+     20,
+     30,
+     40
+    ],
+    "kids": [],
+    "leaf": true,
+    "next": null
+   }
+  },
+  {
+   "op": "insert",
+   "key": 50,
+   "after": {
+    "id": 2,
+    "keys": [
+     30
+    ],
+    "leaf": false,
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       10,
+       20
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": 3
+     },
+     {
+      "id": 3,
+      "keys": [
+       30,
+       40,
+       50
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": null
+     }
+    ]
+   }
+  },
+  {
+   "op": "insert",
+   "key": 25,
+   "after": {
+    "id": 2,
+    "keys": [
+     30
+    ],
+    "leaf": false,
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       10,
+       20,
+       25
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": 3
+     },
+     {
+      "id": 3,
+      "keys": [
+       30,
+       40,
+       50
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": null
+     }
+    ]
+   }
+  },
+  {
+   "op": "insert",
+   "key": 35,
+   "after": {
+    "id": 2,
+    "keys": [
+     30
+    ],
+    "leaf": false,
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       10,
+       20,
+       25
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": 3
+     },
+     {
+      "id": 3,
+      "keys": [
+       30,
+       35,
+       40,
+       50
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": null
+     }
+    ]
+   }
+  },
+  {
+   "op": "insert",
+   "key": 5,
+   "after": {
+    "id": 2,
+    "keys": [
+     30
+    ],
+    "leaf": false,
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       5,
+       10,
+       20,
+       25
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": 3
+     },
+     {
+      "id": 3,
+      "keys": [
+       30,
+       35,
+       40,
+       50
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": null
+     }
+    ]
+   }
+  },
+  {
+   "op": "insert",
+   "key": 15,
+   "after": {
+    "id": 2,
+    "keys": [
+     15,
+     30
+    ],
+    "leaf": false,
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       5,
+       10
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": 4
+     },
+     {
+      "id": 4,
+      "keys": [
+       15,
+       20,
+       25
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": 3
+     },
+     {
+      "id": 3,
+      "keys": [
+       30,
+       35,
+       40,
+       50
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": null
+     }
+    ]
+   }
+  },
+  {
+   "op": "insert",
+   "key": 45,
+   "after": {
+    "id": 2,
+    "keys": [
+     15,
+     30,
+     40
+    ],
+    "leaf": false,
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       5,
+       10
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": 4
+     },
+     {
+      "id": 4,
+      "keys": [
+       15,
+       20,
+       25
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": 3
+     },
+     {
+      "id": 3,
+      "keys": [
+       30,
+       35
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": 5
+     },
+     {
+      "id": 5,
+      "keys": [
+       40,
+       45,
+       50
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": null
+     }
+    ]
+   }
+  },
+  {
+   "op": "insert",
+   "key": 60,
+   "after": {
+    "id": 2,
+    "keys": [
+     15,
+     30,
+     40
+    ],
+    "leaf": false,
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       5,
+       10
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": 4
+     },
+     {
+      "id": 4,
+      "keys": [
+       15,
+       20,
+       25
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": 3
+     },
+     {
+      "id": 3,
+      "keys": [
+       30,
+       35
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": 5
+     },
+     {
+      "id": 5,
+      "keys": [
+       40,
+       45,
+       50,
+       60
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": null
+     }
+    ]
+   }
+  },
+  {
+   "op": "insert",
+   "key": 70,
+   "after": {
+    "id": 2,
+    "keys": [
+     15,
+     30,
+     40,
+     50
+    ],
+    "leaf": false,
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       5,
+       10
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": 4
+     },
+     {
+      "id": 4,
+      "keys": [
+       15,
+       20,
+       25
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": 3
+     },
+     {
+      "id": 3,
+      "keys": [
+       30,
+       35
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": 5
+     },
+     {
+      "id": 5,
+      "keys": [
+       40,
+       45
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": 6
+     },
+     {
+      "id": 6,
+      "keys": [
+       50,
+       60,
+       70
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": null
+     }
+    ]
+   }
+  },
+  {
+   "op": "insert",
+   "key": 80,
+   "after": {
+    "id": 2,
+    "keys": [
+     15,
+     30,
+     40,
+     50
+    ],
+    "leaf": false,
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       5,
+       10
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": 4
+     },
+     {
+      "id": 4,
+      "keys": [
+       15,
+       20,
+       25
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": 3
+     },
+     {
+      "id": 3,
+      "keys": [
+       30,
+       35
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": 5
+     },
+     {
+      "id": 5,
+      "keys": [
+       40,
+       45
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": 6
+     },
+     {
+      "id": 6,
+      "keys": [
+       50,
+       60,
+       70,
+       80
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": null
+     }
+    ]
+   }
+  },
+  {
+   "op": "insert",
+   "key": 22,
+   "after": {
+    "id": 2,
+    "keys": [
+     15,
+     30,
+     40,
+     50
+    ],
+    "leaf": false,
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       5,
+       10
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": 4
+     },
+     {
+      "id": 4,
+      "keys": [
+       15,
+       20,
+       22,
+       25
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": 3
+     },
+     {
+      "id": 3,
+      "keys": [
+       30,
+       35
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": 5
+     },
+     {
+      "id": 5,
+      "keys": [
+       40,
+       45
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": 6
+     },
+     {
+      "id": 6,
+      "keys": [
+       50,
+       60,
+       70,
+       80
+      ],
+      "kids": [],
+      "leaf": true,
+      "next": null
+     }
+    ]
+   }
+  },
+  {
+   "op": "insert",
+   "key": 24,
+   "after": {
+    "id": 7,
+    "keys": [
+     30
+    ],
+    "leaf": false,
+    "kids": [
+     {
+      "id": 2,
+      "keys": [
+       15,
+       22
+      ],
+      "leaf": false,
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         5,
+         10
+        ],
+        "kids": [],
+        "leaf": true,
+        "next": 4
+       },
+       {
+        "id": 4,
+        "keys": [
+         15,
+         20
+        ],
+        "kids": [],
+        "leaf": true,
+        "next": 8
+       },
+       {
+        "id": 8,
+        "keys": [
+         22,
+         24,
+         25
+        ],
+        "kids": [],
+        "leaf": true,
+        "next": 3
+       }
+      ]
+     },
+     {
+      "id": 9,
+      "keys": [
+       40,
+       50
+      ],
+      "leaf": false,
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         30,
+         35
+        ],
+        "kids": [],
+        "leaf": true,
+        "next": 5
+       },
+       {
+        "id": 5,
+        "keys": [
+         40,
+         45
+        ],
+        "kids": [],
+        "leaf": true,
+        "next": 6
+       },
+       {
+        "id": 6,
+        "keys": [
+         50,
+         60,
+         70,
+         80
+        ],
+        "kids": [],
+        "leaf": true,
+        "next": null
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "range": {
+  "lo": 20,
+  "hi": 45,
+  "path": [
+   7,
+   2
+  ],
+  "leaves": [
+   4,
+   8,
+   3,
+   5
+  ],
+  "found": [
+   20,
+   22,
+   24,
+   25,
+   30,
+   35,
+   40,
+   45
+  ]
+ }
+}

@@ -1,0 +1,9838 @@
+{
+ "name": "ch5-all-cases",
+ "style": "bottom-up",
+ "size_name": "order",
+ "size": 5,
+ "max_keys": 4,
+ "min_keys": 2,
+ "note": "",
+ "steps": [
+  {
+   "op": "insert",
+   "key": 1,
+   "result": null,
+   "path": [
+    1
+   ],
+   "before": {
+    "id": 1,
+    "keys": [],
+    "kids": []
+   },
+   "events": [
+    {
+     "type": "op",
+     "op": "insert",
+     "key": 1,
+     "tree": {
+      "id": 1,
+      "keys": [],
+      "kids": []
+     }
+    },
+    {
+     "type": "visit",
+     "node": 1,
+     "key": 1,
+     "case": null,
+     "tree": {
+      "id": 1,
+      "keys": [],
+      "kids": []
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 1,
+      "keys": [
+       1
+      ],
+      "kids": []
+     }
+    }
+   ],
+   "after": {
+    "id": 1,
+    "keys": [
+     1
+    ],
+    "kids": []
+   },
+   "height": 1
+  },
+  {
+   "op": "insert",
+   "key": 2,
+   "result": null,
+   "path": [
+    1
+   ],
+   "before": {
+    "id": 1,
+    "keys": [
+     1
+    ],
+    "kids": []
+   },
+   "events": [
+    {
+     "type": "op",
+     "op": "insert",
+     "key": 2,
+     "tree": {
+      "id": 1,
+      "keys": [
+       1
+      ],
+      "kids": []
+     }
+    },
+    {
+     "type": "visit",
+     "node": 1,
+     "key": 2,
+     "case": null,
+     "tree": {
+      "id": 1,
+      "keys": [
+       1
+      ],
+      "kids": []
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 1,
+      "keys": [
+       1,
+       2
+      ],
+      "kids": []
+     }
+    }
+   ],
+   "after": {
+    "id": 1,
+    "keys": [
+     1,
+     2
+    ],
+    "kids": []
+   },
+   "height": 1
+  },
+  {
+   "op": "insert",
+   "key": 3,
+   "result": null,
+   "path": [
+    1
+   ],
+   "before": {
+    "id": 1,
+    "keys": [
+     1,
+     2
+    ],
+    "kids": []
+   },
+   "events": [
+    {
+     "type": "op",
+     "op": "insert",
+     "key": 3,
+     "tree": {
+      "id": 1,
+      "keys": [
+       1,
+       2
+      ],
+      "kids": []
+     }
+    },
+    {
+     "type": "visit",
+     "node": 1,
+     "key": 3,
+     "case": null,
+     "tree": {
+      "id": 1,
+      "keys": [
+       1,
+       2
+      ],
+      "kids": []
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 1,
+      "keys": [
+       1,
+       2,
+       3
+      ],
+      "kids": []
+     }
+    }
+   ],
+   "after": {
+    "id": 1,
+    "keys": [
+     1,
+     2,
+     3
+    ],
+    "kids": []
+   },
+   "height": 1
+  },
+  {
+   "op": "insert",
+   "key": 4,
+   "result": null,
+   "path": [
+    1
+   ],
+   "before": {
+    "id": 1,
+    "keys": [
+     1,
+     2,
+     3
+    ],
+    "kids": []
+   },
+   "events": [
+    {
+     "type": "op",
+     "op": "insert",
+     "key": 4,
+     "tree": {
+      "id": 1,
+      "keys": [
+       1,
+       2,
+       3
+      ],
+      "kids": []
+     }
+    },
+    {
+     "type": "visit",
+     "node": 1,
+     "key": 4,
+     "case": null,
+     "tree": {
+      "id": 1,
+      "keys": [
+       1,
+       2,
+       3
+      ],
+      "kids": []
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 1,
+      "keys": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "kids": []
+     }
+    }
+   ],
+   "after": {
+    "id": 1,
+    "keys": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "kids": []
+   },
+   "height": 1
+  },
+  {
+   "op": "insert",
+   "key": 5,
+   "result": null,
+   "path": [
+    1
+   ],
+   "before": {
+    "id": 1,
+    "keys": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "kids": []
+   },
+   "events": [
+    {
+     "type": "op",
+     "op": "insert",
+     "key": 5,
+     "tree": {
+      "id": 1,
+      "keys": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "kids": []
+     }
+    },
+    {
+     "type": "visit",
+     "node": 1,
+     "key": 5,
+     "case": null,
+     "tree": {
+      "id": 1,
+      "keys": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "kids": []
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 1,
+      "keys": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "kids": []
+     }
+    },
+    {
+     "type": "overflow",
+     "node": 1,
+     "tree": {
+      "id": 1,
+      "keys": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "kids": []
+     }
+    },
+    {
+     "type": "split",
+     "node": 1,
+     "right": 2,
+     "middle": 3,
+     "right_tree": {
+      "id": 2,
+      "keys": [
+       4,
+       5
+      ],
+      "kids": []
+     },
+     "tree": {
+      "id": 1,
+      "keys": [
+       1,
+       2
+      ],
+      "kids": []
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 3,
+      "keys": [
+       3
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "grow",
+     "old": 1,
+     "new": 3,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       }
+      ]
+     }
+    }
+   ],
+   "after": {
+    "id": 3,
+    "keys": [
+     3
+    ],
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       1,
+       2
+      ],
+      "kids": []
+     },
+     {
+      "id": 2,
+      "keys": [
+       4,
+       5
+      ],
+      "kids": []
+     }
+    ]
+   },
+   "height": 2
+  },
+  {
+   "op": "insert",
+   "key": 6,
+   "result": null,
+   "path": [
+    3,
+    2
+   ],
+   "before": {
+    "id": 3,
+    "keys": [
+     3
+    ],
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       1,
+       2
+      ],
+      "kids": []
+     },
+     {
+      "id": 2,
+      "keys": [
+       4,
+       5
+      ],
+      "kids": []
+     }
+    ]
+   },
+   "events": [
+    {
+     "type": "op",
+     "op": "insert",
+     "key": 6,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 3,
+     "key": 6,
+     "case": null,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 2,
+     "key": 6,
+     "case": null,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 3,
+      "keys": [
+       3
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5,
+         6
+        ],
+        "kids": []
+       }
+      ]
+     }
+    }
+   ],
+   "after": {
+    "id": 3,
+    "keys": [
+     3
+    ],
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       1,
+       2
+      ],
+      "kids": []
+     },
+     {
+      "id": 2,
+      "keys": [
+       4,
+       5,
+       6
+      ],
+      "kids": []
+     }
+    ]
+   },
+   "height": 2
+  },
+  {
+   "op": "insert",
+   "key": 7,
+   "result": null,
+   "path": [
+    3,
+    2
+   ],
+   "before": {
+    "id": 3,
+    "keys": [
+     3
+    ],
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       1,
+       2
+      ],
+      "kids": []
+     },
+     {
+      "id": 2,
+      "keys": [
+       4,
+       5,
+       6
+      ],
+      "kids": []
+     }
+    ]
+   },
+   "events": [
+    {
+     "type": "op",
+     "op": "insert",
+     "key": 7,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5,
+         6
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 3,
+     "key": 7,
+     "case": null,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5,
+         6
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 2,
+     "key": 7,
+     "case": null,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5,
+         6
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 3,
+      "keys": [
+       3
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5,
+         6,
+         7
+        ],
+        "kids": []
+       }
+      ]
+     }
+    }
+   ],
+   "after": {
+    "id": 3,
+    "keys": [
+     3
+    ],
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       1,
+       2
+      ],
+      "kids": []
+     },
+     {
+      "id": 2,
+      "keys": [
+       4,
+       5,
+       6,
+       7
+      ],
+      "kids": []
+     }
+    ]
+   },
+   "height": 2
+  },
+  {
+   "op": "insert",
+   "key": 8,
+   "result": null,
+   "path": [
+    3,
+    2
+   ],
+   "before": {
+    "id": 3,
+    "keys": [
+     3
+    ],
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       1,
+       2
+      ],
+      "kids": []
+     },
+     {
+      "id": 2,
+      "keys": [
+       4,
+       5,
+       6,
+       7
+      ],
+      "kids": []
+     }
+    ]
+   },
+   "events": [
+    {
+     "type": "op",
+     "op": "insert",
+     "key": 8,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5,
+         6,
+         7
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 3,
+     "key": 8,
+     "case": null,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5,
+         6,
+         7
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 2,
+     "key": 8,
+     "case": null,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5,
+         6,
+         7
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 3,
+      "keys": [
+       3
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5,
+         6,
+         7,
+         8
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "overflow",
+     "node": 2,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5,
+         6,
+         7,
+         8
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "split",
+     "node": 2,
+     "right": 4,
+     "middle": 6,
+     "right_tree": {
+      "id": 4,
+      "keys": [
+       7,
+       8
+      ],
+      "kids": []
+     },
+     "tree": {
+      "id": 3,
+      "keys": [
+       3
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       }
+      ]
+     }
+    }
+   ],
+   "after": {
+    "id": 3,
+    "keys": [
+     3,
+     6
+    ],
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       1,
+       2
+      ],
+      "kids": []
+     },
+     {
+      "id": 2,
+      "keys": [
+       4,
+       5
+      ],
+      "kids": []
+     },
+     {
+      "id": 4,
+      "keys": [
+       7,
+       8
+      ],
+      "kids": []
+     }
+    ]
+   },
+   "height": 2
+  },
+  {
+   "op": "insert",
+   "key": 9,
+   "result": null,
+   "path": [
+    3,
+    4
+   ],
+   "before": {
+    "id": 3,
+    "keys": [
+     3,
+     6
+    ],
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       1,
+       2
+      ],
+      "kids": []
+     },
+     {
+      "id": 2,
+      "keys": [
+       4,
+       5
+      ],
+      "kids": []
+     },
+     {
+      "id": 4,
+      "keys": [
+       7,
+       8
+      ],
+      "kids": []
+     }
+    ]
+   },
+   "events": [
+    {
+     "type": "op",
+     "op": "insert",
+     "key": 9,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 3,
+     "key": 9,
+     "case": null,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 4,
+     "key": 9,
+     "case": null,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8,
+         9
+        ],
+        "kids": []
+       }
+      ]
+     }
+    }
+   ],
+   "after": {
+    "id": 3,
+    "keys": [
+     3,
+     6
+    ],
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       1,
+       2
+      ],
+      "kids": []
+     },
+     {
+      "id": 2,
+      "keys": [
+       4,
+       5
+      ],
+      "kids": []
+     },
+     {
+      "id": 4,
+      "keys": [
+       7,
+       8,
+       9
+      ],
+      "kids": []
+     }
+    ]
+   },
+   "height": 2
+  },
+  {
+   "op": "insert",
+   "key": 10,
+   "result": null,
+   "path": [
+    3,
+    4
+   ],
+   "before": {
+    "id": 3,
+    "keys": [
+     3,
+     6
+    ],
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       1,
+       2
+      ],
+      "kids": []
+     },
+     {
+      "id": 2,
+      "keys": [
+       4,
+       5
+      ],
+      "kids": []
+     },
+     {
+      "id": 4,
+      "keys": [
+       7,
+       8,
+       9
+      ],
+      "kids": []
+     }
+    ]
+   },
+   "events": [
+    {
+     "type": "op",
+     "op": "insert",
+     "key": 10,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8,
+         9
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 3,
+     "key": 10,
+     "case": null,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8,
+         9
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 4,
+     "key": 10,
+     "case": null,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8,
+         9
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8,
+         9,
+         10
+        ],
+        "kids": []
+       }
+      ]
+     }
+    }
+   ],
+   "after": {
+    "id": 3,
+    "keys": [
+     3,
+     6
+    ],
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       1,
+       2
+      ],
+      "kids": []
+     },
+     {
+      "id": 2,
+      "keys": [
+       4,
+       5
+      ],
+      "kids": []
+     },
+     {
+      "id": 4,
+      "keys": [
+       7,
+       8,
+       9,
+       10
+      ],
+      "kids": []
+     }
+    ]
+   },
+   "height": 2
+  },
+  {
+   "op": "insert",
+   "key": 11,
+   "result": null,
+   "path": [
+    3,
+    4
+   ],
+   "before": {
+    "id": 3,
+    "keys": [
+     3,
+     6
+    ],
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       1,
+       2
+      ],
+      "kids": []
+     },
+     {
+      "id": 2,
+      "keys": [
+       4,
+       5
+      ],
+      "kids": []
+     },
+     {
+      "id": 4,
+      "keys": [
+       7,
+       8,
+       9,
+       10
+      ],
+      "kids": []
+     }
+    ]
+   },
+   "events": [
+    {
+     "type": "op",
+     "op": "insert",
+     "key": 11,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8,
+         9,
+         10
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 3,
+     "key": 11,
+     "case": null,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8,
+         9,
+         10
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 4,
+     "key": 11,
+     "case": null,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8,
+         9,
+         10
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8,
+         9,
+         10,
+         11
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "overflow",
+     "node": 4,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8,
+         9,
+         10,
+         11
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "split",
+     "node": 4,
+     "right": 5,
+     "middle": 9,
+     "right_tree": {
+      "id": 5,
+      "keys": [
+       10,
+       11
+      ],
+      "kids": []
+     },
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6,
+       9
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       }
+      ]
+     }
+    }
+   ],
+   "after": {
+    "id": 3,
+    "keys": [
+     3,
+     6,
+     9
+    ],
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       1,
+       2
+      ],
+      "kids": []
+     },
+     {
+      "id": 2,
+      "keys": [
+       4,
+       5
+      ],
+      "kids": []
+     },
+     {
+      "id": 4,
+      "keys": [
+       7,
+       8
+      ],
+      "kids": []
+     },
+     {
+      "id": 5,
+      "keys": [
+       10,
+       11
+      ],
+      "kids": []
+     }
+    ]
+   },
+   "height": 2
+  },
+  {
+   "op": "insert",
+   "key": 12,
+   "result": null,
+   "path": [
+    3,
+    5
+   ],
+   "before": {
+    "id": 3,
+    "keys": [
+     3,
+     6,
+     9
+    ],
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       1,
+       2
+      ],
+      "kids": []
+     },
+     {
+      "id": 2,
+      "keys": [
+       4,
+       5
+      ],
+      "kids": []
+     },
+     {
+      "id": 4,
+      "keys": [
+       7,
+       8
+      ],
+      "kids": []
+     },
+     {
+      "id": 5,
+      "keys": [
+       10,
+       11
+      ],
+      "kids": []
+     }
+    ]
+   },
+   "events": [
+    {
+     "type": "op",
+     "op": "insert",
+     "key": 12,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6,
+       9
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 3,
+     "key": 12,
+     "case": null,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6,
+       9
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 5,
+     "key": 12,
+     "case": null,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6,
+       9
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6,
+       9
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11,
+         12
+        ],
+        "kids": []
+       }
+      ]
+     }
+    }
+   ],
+   "after": {
+    "id": 3,
+    "keys": [
+     3,
+     6,
+     9
+    ],
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       1,
+       2
+      ],
+      "kids": []
+     },
+     {
+      "id": 2,
+      "keys": [
+       4,
+       5
+      ],
+      "kids": []
+     },
+     {
+      "id": 4,
+      "keys": [
+       7,
+       8
+      ],
+      "kids": []
+     },
+     {
+      "id": 5,
+      "keys": [
+       10,
+       11,
+       12
+      ],
+      "kids": []
+     }
+    ]
+   },
+   "height": 2
+  },
+  {
+   "op": "insert",
+   "key": 13,
+   "result": null,
+   "path": [
+    3,
+    5
+   ],
+   "before": {
+    "id": 3,
+    "keys": [
+     3,
+     6,
+     9
+    ],
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       1,
+       2
+      ],
+      "kids": []
+     },
+     {
+      "id": 2,
+      "keys": [
+       4,
+       5
+      ],
+      "kids": []
+     },
+     {
+      "id": 4,
+      "keys": [
+       7,
+       8
+      ],
+      "kids": []
+     },
+     {
+      "id": 5,
+      "keys": [
+       10,
+       11,
+       12
+      ],
+      "kids": []
+     }
+    ]
+   },
+   "events": [
+    {
+     "type": "op",
+     "op": "insert",
+     "key": 13,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6,
+       9
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11,
+         12
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 3,
+     "key": 13,
+     "case": null,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6,
+       9
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11,
+         12
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 5,
+     "key": 13,
+     "case": null,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6,
+       9
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11,
+         12
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6,
+       9
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11,
+         12,
+         13
+        ],
+        "kids": []
+       }
+      ]
+     }
+    }
+   ],
+   "after": {
+    "id": 3,
+    "keys": [
+     3,
+     6,
+     9
+    ],
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       1,
+       2
+      ],
+      "kids": []
+     },
+     {
+      "id": 2,
+      "keys": [
+       4,
+       5
+      ],
+      "kids": []
+     },
+     {
+      "id": 4,
+      "keys": [
+       7,
+       8
+      ],
+      "kids": []
+     },
+     {
+      "id": 5,
+      "keys": [
+       10,
+       11,
+       12,
+       13
+      ],
+      "kids": []
+     }
+    ]
+   },
+   "height": 2
+  },
+  {
+   "op": "insert",
+   "key": 14,
+   "result": null,
+   "path": [
+    3,
+    5
+   ],
+   "before": {
+    "id": 3,
+    "keys": [
+     3,
+     6,
+     9
+    ],
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       1,
+       2
+      ],
+      "kids": []
+     },
+     {
+      "id": 2,
+      "keys": [
+       4,
+       5
+      ],
+      "kids": []
+     },
+     {
+      "id": 4,
+      "keys": [
+       7,
+       8
+      ],
+      "kids": []
+     },
+     {
+      "id": 5,
+      "keys": [
+       10,
+       11,
+       12,
+       13
+      ],
+      "kids": []
+     }
+    ]
+   },
+   "events": [
+    {
+     "type": "op",
+     "op": "insert",
+     "key": 14,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6,
+       9
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11,
+         12,
+         13
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 3,
+     "key": 14,
+     "case": null,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6,
+       9
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11,
+         12,
+         13
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 5,
+     "key": 14,
+     "case": null,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6,
+       9
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11,
+         12,
+         13
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6,
+       9
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11,
+         12,
+         13,
+         14
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "overflow",
+     "node": 5,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6,
+       9
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11,
+         12,
+         13,
+         14
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "split",
+     "node": 5,
+     "right": 6,
+     "middle": 12,
+     "right_tree": {
+      "id": 6,
+      "keys": [
+       13,
+       14
+      ],
+      "kids": []
+     },
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6,
+       9
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6,
+       9,
+       12
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       },
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14
+        ],
+        "kids": []
+       }
+      ]
+     }
+    }
+   ],
+   "after": {
+    "id": 3,
+    "keys": [
+     3,
+     6,
+     9,
+     12
+    ],
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       1,
+       2
+      ],
+      "kids": []
+     },
+     {
+      "id": 2,
+      "keys": [
+       4,
+       5
+      ],
+      "kids": []
+     },
+     {
+      "id": 4,
+      "keys": [
+       7,
+       8
+      ],
+      "kids": []
+     },
+     {
+      "id": 5,
+      "keys": [
+       10,
+       11
+      ],
+      "kids": []
+     },
+     {
+      "id": 6,
+      "keys": [
+       13,
+       14
+      ],
+      "kids": []
+     }
+    ]
+   },
+   "height": 2
+  },
+  {
+   "op": "insert",
+   "key": 15,
+   "result": null,
+   "path": [
+    3,
+    6
+   ],
+   "before": {
+    "id": 3,
+    "keys": [
+     3,
+     6,
+     9,
+     12
+    ],
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       1,
+       2
+      ],
+      "kids": []
+     },
+     {
+      "id": 2,
+      "keys": [
+       4,
+       5
+      ],
+      "kids": []
+     },
+     {
+      "id": 4,
+      "keys": [
+       7,
+       8
+      ],
+      "kids": []
+     },
+     {
+      "id": 5,
+      "keys": [
+       10,
+       11
+      ],
+      "kids": []
+     },
+     {
+      "id": 6,
+      "keys": [
+       13,
+       14
+      ],
+      "kids": []
+     }
+    ]
+   },
+   "events": [
+    {
+     "type": "op",
+     "op": "insert",
+     "key": 15,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6,
+       9,
+       12
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       },
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 3,
+     "key": 15,
+     "case": null,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6,
+       9,
+       12
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       },
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 6,
+     "key": 15,
+     "case": null,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6,
+       9,
+       12
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       },
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6,
+       9,
+       12
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       },
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14,
+         15
+        ],
+        "kids": []
+       }
+      ]
+     }
+    }
+   ],
+   "after": {
+    "id": 3,
+    "keys": [
+     3,
+     6,
+     9,
+     12
+    ],
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       1,
+       2
+      ],
+      "kids": []
+     },
+     {
+      "id": 2,
+      "keys": [
+       4,
+       5
+      ],
+      "kids": []
+     },
+     {
+      "id": 4,
+      "keys": [
+       7,
+       8
+      ],
+      "kids": []
+     },
+     {
+      "id": 5,
+      "keys": [
+       10,
+       11
+      ],
+      "kids": []
+     },
+     {
+      "id": 6,
+      "keys": [
+       13,
+       14,
+       15
+      ],
+      "kids": []
+     }
+    ]
+   },
+   "height": 2
+  },
+  {
+   "op": "insert",
+   "key": 16,
+   "result": null,
+   "path": [
+    3,
+    6
+   ],
+   "before": {
+    "id": 3,
+    "keys": [
+     3,
+     6,
+     9,
+     12
+    ],
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       1,
+       2
+      ],
+      "kids": []
+     },
+     {
+      "id": 2,
+      "keys": [
+       4,
+       5
+      ],
+      "kids": []
+     },
+     {
+      "id": 4,
+      "keys": [
+       7,
+       8
+      ],
+      "kids": []
+     },
+     {
+      "id": 5,
+      "keys": [
+       10,
+       11
+      ],
+      "kids": []
+     },
+     {
+      "id": 6,
+      "keys": [
+       13,
+       14,
+       15
+      ],
+      "kids": []
+     }
+    ]
+   },
+   "events": [
+    {
+     "type": "op",
+     "op": "insert",
+     "key": 16,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6,
+       9,
+       12
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       },
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14,
+         15
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 3,
+     "key": 16,
+     "case": null,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6,
+       9,
+       12
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       },
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14,
+         15
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 6,
+     "key": 16,
+     "case": null,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6,
+       9,
+       12
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       },
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14,
+         15
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6,
+       9,
+       12
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       },
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14,
+         15,
+         16
+        ],
+        "kids": []
+       }
+      ]
+     }
+    }
+   ],
+   "after": {
+    "id": 3,
+    "keys": [
+     3,
+     6,
+     9,
+     12
+    ],
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       1,
+       2
+      ],
+      "kids": []
+     },
+     {
+      "id": 2,
+      "keys": [
+       4,
+       5
+      ],
+      "kids": []
+     },
+     {
+      "id": 4,
+      "keys": [
+       7,
+       8
+      ],
+      "kids": []
+     },
+     {
+      "id": 5,
+      "keys": [
+       10,
+       11
+      ],
+      "kids": []
+     },
+     {
+      "id": 6,
+      "keys": [
+       13,
+       14,
+       15,
+       16
+      ],
+      "kids": []
+     }
+    ]
+   },
+   "height": 2
+  },
+  {
+   "op": "insert",
+   "key": 17,
+   "result": null,
+   "path": [
+    3,
+    6
+   ],
+   "before": {
+    "id": 3,
+    "keys": [
+     3,
+     6,
+     9,
+     12
+    ],
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       1,
+       2
+      ],
+      "kids": []
+     },
+     {
+      "id": 2,
+      "keys": [
+       4,
+       5
+      ],
+      "kids": []
+     },
+     {
+      "id": 4,
+      "keys": [
+       7,
+       8
+      ],
+      "kids": []
+     },
+     {
+      "id": 5,
+      "keys": [
+       10,
+       11
+      ],
+      "kids": []
+     },
+     {
+      "id": 6,
+      "keys": [
+       13,
+       14,
+       15,
+       16
+      ],
+      "kids": []
+     }
+    ]
+   },
+   "events": [
+    {
+     "type": "op",
+     "op": "insert",
+     "key": 17,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6,
+       9,
+       12
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       },
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14,
+         15,
+         16
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 3,
+     "key": 17,
+     "case": null,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6,
+       9,
+       12
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       },
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14,
+         15,
+         16
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 6,
+     "key": 17,
+     "case": null,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6,
+       9,
+       12
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       },
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14,
+         15,
+         16
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6,
+       9,
+       12
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       },
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14,
+         15,
+         16,
+         17
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "overflow",
+     "node": 6,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6,
+       9,
+       12
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       },
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14,
+         15,
+         16,
+         17
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "split",
+     "node": 6,
+     "right": 7,
+     "middle": 15,
+     "right_tree": {
+      "id": 7,
+      "keys": [
+       16,
+       17
+      ],
+      "kids": []
+     },
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6,
+       9,
+       12
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       },
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6,
+       9,
+       12,
+       15
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       },
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14
+        ],
+        "kids": []
+       },
+       {
+        "id": 7,
+        "keys": [
+         16,
+         17
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "overflow",
+     "node": 3,
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6,
+       9,
+       12,
+       15
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       },
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14
+        ],
+        "kids": []
+       },
+       {
+        "id": 7,
+        "keys": [
+         16,
+         17
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "split",
+     "node": 3,
+     "right": 8,
+     "middle": 9,
+     "right_tree": {
+      "id": 8,
+      "keys": [
+       12,
+       15
+      ],
+      "kids": [
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       },
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14
+        ],
+        "kids": []
+       },
+       {
+        "id": 7,
+        "keys": [
+         16,
+         17
+        ],
+        "kids": []
+       }
+      ]
+     },
+     "tree": {
+      "id": 3,
+      "keys": [
+       3,
+       6
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 9,
+      "keys": [
+       9
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         3,
+         6
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2
+          ],
+          "kids": []
+         },
+         {
+          "id": 2,
+          "keys": [
+           4,
+           5
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         12,
+         15
+        ],
+        "kids": [
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         },
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "grow",
+     "old": 3,
+     "new": 9,
+     "tree": {
+      "id": 9,
+      "keys": [
+       9
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         3,
+         6
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2
+          ],
+          "kids": []
+         },
+         {
+          "id": 2,
+          "keys": [
+           4,
+           5
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         12,
+         15
+        ],
+        "kids": [
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         },
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "after": {
+    "id": 9,
+    "keys": [
+     9
+    ],
+    "kids": [
+     {
+      "id": 3,
+      "keys": [
+       3,
+       6
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       }
+      ]
+     },
+     {
+      "id": 8,
+      "keys": [
+       12,
+       15
+      ],
+      "kids": [
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       },
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14
+        ],
+        "kids": []
+       },
+       {
+        "id": 7,
+        "keys": [
+         16,
+         17
+        ],
+        "kids": []
+       }
+      ]
+     }
+    ]
+   },
+   "height": 3
+  },
+  {
+   "op": "insert",
+   "key": 18,
+   "result": null,
+   "path": [
+    9,
+    8,
+    7
+   ],
+   "before": {
+    "id": 9,
+    "keys": [
+     9
+    ],
+    "kids": [
+     {
+      "id": 3,
+      "keys": [
+       3,
+       6
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       }
+      ]
+     },
+     {
+      "id": 8,
+      "keys": [
+       12,
+       15
+      ],
+      "kids": [
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       },
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14
+        ],
+        "kids": []
+       },
+       {
+        "id": 7,
+        "keys": [
+         16,
+         17
+        ],
+        "kids": []
+       }
+      ]
+     }
+    ]
+   },
+   "events": [
+    {
+     "type": "op",
+     "op": "insert",
+     "key": 18,
+     "tree": {
+      "id": 9,
+      "keys": [
+       9
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         3,
+         6
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2
+          ],
+          "kids": []
+         },
+         {
+          "id": 2,
+          "keys": [
+           4,
+           5
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         12,
+         15
+        ],
+        "kids": [
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         },
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 9,
+     "key": 18,
+     "case": null,
+     "tree": {
+      "id": 9,
+      "keys": [
+       9
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         3,
+         6
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2
+          ],
+          "kids": []
+         },
+         {
+          "id": 2,
+          "keys": [
+           4,
+           5
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         12,
+         15
+        ],
+        "kids": [
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         },
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 8,
+     "key": 18,
+     "case": null,
+     "tree": {
+      "id": 9,
+      "keys": [
+       9
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         3,
+         6
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2
+          ],
+          "kids": []
+         },
+         {
+          "id": 2,
+          "keys": [
+           4,
+           5
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         12,
+         15
+        ],
+        "kids": [
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         },
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 7,
+     "key": 18,
+     "case": null,
+     "tree": {
+      "id": 9,
+      "keys": [
+       9
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         3,
+         6
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2
+          ],
+          "kids": []
+         },
+         {
+          "id": 2,
+          "keys": [
+           4,
+           5
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         12,
+         15
+        ],
+        "kids": [
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         },
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 9,
+      "keys": [
+       9
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         3,
+         6
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2
+          ],
+          "kids": []
+         },
+         {
+          "id": 2,
+          "keys": [
+           4,
+           5
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         12,
+         15
+        ],
+        "kids": [
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         },
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17,
+           18
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "after": {
+    "id": 9,
+    "keys": [
+     9
+    ],
+    "kids": [
+     {
+      "id": 3,
+      "keys": [
+       3,
+       6
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       }
+      ]
+     },
+     {
+      "id": 8,
+      "keys": [
+       12,
+       15
+      ],
+      "kids": [
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       },
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14
+        ],
+        "kids": []
+       },
+       {
+        "id": 7,
+        "keys": [
+         16,
+         17,
+         18
+        ],
+        "kids": []
+       }
+      ]
+     }
+    ]
+   },
+   "height": 3
+  },
+  {
+   "op": "insert",
+   "key": 19,
+   "result": null,
+   "path": [
+    9,
+    8,
+    7
+   ],
+   "before": {
+    "id": 9,
+    "keys": [
+     9
+    ],
+    "kids": [
+     {
+      "id": 3,
+      "keys": [
+       3,
+       6
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       }
+      ]
+     },
+     {
+      "id": 8,
+      "keys": [
+       12,
+       15
+      ],
+      "kids": [
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       },
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14
+        ],
+        "kids": []
+       },
+       {
+        "id": 7,
+        "keys": [
+         16,
+         17,
+         18
+        ],
+        "kids": []
+       }
+      ]
+     }
+    ]
+   },
+   "events": [
+    {
+     "type": "op",
+     "op": "insert",
+     "key": 19,
+     "tree": {
+      "id": 9,
+      "keys": [
+       9
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         3,
+         6
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2
+          ],
+          "kids": []
+         },
+         {
+          "id": 2,
+          "keys": [
+           4,
+           5
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         12,
+         15
+        ],
+        "kids": [
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         },
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17,
+           18
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 9,
+     "key": 19,
+     "case": null,
+     "tree": {
+      "id": 9,
+      "keys": [
+       9
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         3,
+         6
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2
+          ],
+          "kids": []
+         },
+         {
+          "id": 2,
+          "keys": [
+           4,
+           5
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         12,
+         15
+        ],
+        "kids": [
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         },
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17,
+           18
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 8,
+     "key": 19,
+     "case": null,
+     "tree": {
+      "id": 9,
+      "keys": [
+       9
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         3,
+         6
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2
+          ],
+          "kids": []
+         },
+         {
+          "id": 2,
+          "keys": [
+           4,
+           5
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         12,
+         15
+        ],
+        "kids": [
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         },
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17,
+           18
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 7,
+     "key": 19,
+     "case": null,
+     "tree": {
+      "id": 9,
+      "keys": [
+       9
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         3,
+         6
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2
+          ],
+          "kids": []
+         },
+         {
+          "id": 2,
+          "keys": [
+           4,
+           5
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         12,
+         15
+        ],
+        "kids": [
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         },
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17,
+           18
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 9,
+      "keys": [
+       9
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         3,
+         6
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2
+          ],
+          "kids": []
+         },
+         {
+          "id": 2,
+          "keys": [
+           4,
+           5
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         12,
+         15
+        ],
+        "kids": [
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         },
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17,
+           18,
+           19
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "after": {
+    "id": 9,
+    "keys": [
+     9
+    ],
+    "kids": [
+     {
+      "id": 3,
+      "keys": [
+       3,
+       6
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       }
+      ]
+     },
+     {
+      "id": 8,
+      "keys": [
+       12,
+       15
+      ],
+      "kids": [
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       },
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14
+        ],
+        "kids": []
+       },
+       {
+        "id": 7,
+        "keys": [
+         16,
+         17,
+         18,
+         19
+        ],
+        "kids": []
+       }
+      ]
+     }
+    ]
+   },
+   "height": 3
+  },
+  {
+   "op": "insert",
+   "key": 20,
+   "result": null,
+   "path": [
+    9,
+    8,
+    7
+   ],
+   "before": {
+    "id": 9,
+    "keys": [
+     9
+    ],
+    "kids": [
+     {
+      "id": 3,
+      "keys": [
+       3,
+       6
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       }
+      ]
+     },
+     {
+      "id": 8,
+      "keys": [
+       12,
+       15
+      ],
+      "kids": [
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       },
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14
+        ],
+        "kids": []
+       },
+       {
+        "id": 7,
+        "keys": [
+         16,
+         17,
+         18,
+         19
+        ],
+        "kids": []
+       }
+      ]
+     }
+    ]
+   },
+   "events": [
+    {
+     "type": "op",
+     "op": "insert",
+     "key": 20,
+     "tree": {
+      "id": 9,
+      "keys": [
+       9
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         3,
+         6
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2
+          ],
+          "kids": []
+         },
+         {
+          "id": 2,
+          "keys": [
+           4,
+           5
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         12,
+         15
+        ],
+        "kids": [
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         },
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17,
+           18,
+           19
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 9,
+     "key": 20,
+     "case": null,
+     "tree": {
+      "id": 9,
+      "keys": [
+       9
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         3,
+         6
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2
+          ],
+          "kids": []
+         },
+         {
+          "id": 2,
+          "keys": [
+           4,
+           5
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         12,
+         15
+        ],
+        "kids": [
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         },
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17,
+           18,
+           19
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 8,
+     "key": 20,
+     "case": null,
+     "tree": {
+      "id": 9,
+      "keys": [
+       9
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         3,
+         6
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2
+          ],
+          "kids": []
+         },
+         {
+          "id": 2,
+          "keys": [
+           4,
+           5
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         12,
+         15
+        ],
+        "kids": [
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         },
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17,
+           18,
+           19
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 7,
+     "key": 20,
+     "case": null,
+     "tree": {
+      "id": 9,
+      "keys": [
+       9
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         3,
+         6
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2
+          ],
+          "kids": []
+         },
+         {
+          "id": 2,
+          "keys": [
+           4,
+           5
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         12,
+         15
+        ],
+        "kids": [
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         },
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17,
+           18,
+           19
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 9,
+      "keys": [
+       9
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         3,
+         6
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2
+          ],
+          "kids": []
+         },
+         {
+          "id": 2,
+          "keys": [
+           4,
+           5
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         12,
+         15
+        ],
+        "kids": [
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         },
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17,
+           18,
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "overflow",
+     "node": 7,
+     "tree": {
+      "id": 9,
+      "keys": [
+       9
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         3,
+         6
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2
+          ],
+          "kids": []
+         },
+         {
+          "id": 2,
+          "keys": [
+           4,
+           5
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         12,
+         15
+        ],
+        "kids": [
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         },
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17,
+           18,
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "split",
+     "node": 7,
+     "right": 10,
+     "middle": 18,
+     "right_tree": {
+      "id": 10,
+      "keys": [
+       19,
+       20
+      ],
+      "kids": []
+     },
+     "tree": {
+      "id": 9,
+      "keys": [
+       9
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         3,
+         6
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2
+          ],
+          "kids": []
+         },
+         {
+          "id": 2,
+          "keys": [
+           4,
+           5
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         12,
+         15
+        ],
+        "kids": [
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         },
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 9,
+      "keys": [
+       9
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         3,
+         6
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2
+          ],
+          "kids": []
+         },
+         {
+          "id": 2,
+          "keys": [
+           4,
+           5
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         12,
+         15,
+         18
+        ],
+        "kids": [
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         },
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         },
+         {
+          "id": 10,
+          "keys": [
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "after": {
+    "id": 9,
+    "keys": [
+     9
+    ],
+    "kids": [
+     {
+      "id": 3,
+      "keys": [
+       3,
+       6
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       }
+      ]
+     },
+     {
+      "id": 8,
+      "keys": [
+       12,
+       15,
+       18
+      ],
+      "kids": [
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       },
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14
+        ],
+        "kids": []
+       },
+       {
+        "id": 7,
+        "keys": [
+         16,
+         17
+        ],
+        "kids": []
+       },
+       {
+        "id": 10,
+        "keys": [
+         19,
+         20
+        ],
+        "kids": []
+       }
+      ]
+     }
+    ]
+   },
+   "height": 3
+  },
+  {
+   "op": "delete",
+   "key": 6,
+   "result": true,
+   "path": [
+    9,
+    3
+   ],
+   "before": {
+    "id": 9,
+    "keys": [
+     9
+    ],
+    "kids": [
+     {
+      "id": 3,
+      "keys": [
+       3,
+       6
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2
+        ],
+        "kids": []
+       },
+       {
+        "id": 2,
+        "keys": [
+         4,
+         5
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       }
+      ]
+     },
+     {
+      "id": 8,
+      "keys": [
+       12,
+       15,
+       18
+      ],
+      "kids": [
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       },
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14
+        ],
+        "kids": []
+       },
+       {
+        "id": 7,
+        "keys": [
+         16,
+         17
+        ],
+        "kids": []
+       },
+       {
+        "id": 10,
+        "keys": [
+         19,
+         20
+        ],
+        "kids": []
+       }
+      ]
+     }
+    ]
+   },
+   "events": [
+    {
+     "type": "op",
+     "op": "delete",
+     "key": 6,
+     "tree": {
+      "id": 9,
+      "keys": [
+       9
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         3,
+         6
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2
+          ],
+          "kids": []
+         },
+         {
+          "id": 2,
+          "keys": [
+           4,
+           5
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         12,
+         15,
+         18
+        ],
+        "kids": [
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         },
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         },
+         {
+          "id": 10,
+          "keys": [
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 9,
+     "key": 6,
+     "case": null,
+     "tree": {
+      "id": 9,
+      "keys": [
+       9
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         3,
+         6
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2
+          ],
+          "kids": []
+         },
+         {
+          "id": 2,
+          "keys": [
+           4,
+           5
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         12,
+         15,
+         18
+        ],
+        "kids": [
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         },
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         },
+         {
+          "id": 10,
+          "keys": [
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 3,
+     "key": 6,
+     "case": "found-inside",
+     "tree": {
+      "id": 9,
+      "keys": [
+       9
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         3,
+         6
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2
+          ],
+          "kids": []
+         },
+         {
+          "id": 2,
+          "keys": [
+           4,
+           5
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         12,
+         15,
+         18
+        ],
+        "kids": [
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         },
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         },
+         {
+          "id": 10,
+          "keys": [
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 9,
+      "keys": [
+       9
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         3,
+         5
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2
+          ],
+          "kids": []
+         },
+         {
+          "id": 2,
+          "keys": [
+           4,
+           5
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         12,
+         15,
+         18
+        ],
+        "kids": [
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         },
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         },
+         {
+          "id": 10,
+          "keys": [
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 2,
+     "key": 5,
+     "case": "found-in-leaf",
+     "tree": {
+      "id": 9,
+      "keys": [
+       9
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         3,
+         5
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2
+          ],
+          "kids": []
+         },
+         {
+          "id": 2,
+          "keys": [
+           4,
+           5
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         12,
+         15,
+         18
+        ],
+        "kids": [
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         },
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         },
+         {
+          "id": 10,
+          "keys": [
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 9,
+      "keys": [
+       9
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         3,
+         5
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2
+          ],
+          "kids": []
+         },
+         {
+          "id": 2,
+          "keys": [
+           4
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         12,
+         15,
+         18
+        ],
+        "kids": [
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         },
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         },
+         {
+          "id": 10,
+          "keys": [
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "merge:start",
+     "parent": 3,
+     "i": 0,
+     "child": 1,
+     "right": 2,
+     "tree": {
+      "id": 9,
+      "keys": [
+       9
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         3,
+         5
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2
+          ],
+          "kids": []
+         },
+         {
+          "id": 2,
+          "keys": [
+           4
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         12,
+         15,
+         18
+        ],
+        "kids": [
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         },
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         },
+         {
+          "id": 10,
+          "keys": [
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "merge",
+     "parent": 3,
+     "i": 0,
+     "tree": {
+      "id": 9,
+      "keys": [
+       9
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         5
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2,
+           3,
+           4
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         12,
+         15,
+         18
+        ],
+        "kids": [
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         },
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         },
+         {
+          "id": 10,
+          "keys": [
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "borrow_from_right:start",
+     "parent": 9,
+     "i": 0,
+     "child": 3,
+     "right": null,
+     "tree": {
+      "id": 9,
+      "keys": [
+       9
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         5
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2,
+           3,
+           4
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         12,
+         15,
+         18
+        ],
+        "kids": [
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         },
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         },
+         {
+          "id": 10,
+          "keys": [
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "borrow_from_right",
+     "parent": 9,
+     "i": 0,
+     "tree": {
+      "id": 9,
+      "keys": [
+       12
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         5,
+         9
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2,
+           3,
+           4
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         },
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         15,
+         18
+        ],
+        "kids": [
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         },
+         {
+          "id": 10,
+          "keys": [
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "after": {
+    "id": 9,
+    "keys": [
+     12
+    ],
+    "kids": [
+     {
+      "id": 3,
+      "keys": [
+       5,
+       9
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2,
+         3,
+         4
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       }
+      ]
+     },
+     {
+      "id": 8,
+      "keys": [
+       15,
+       18
+      ],
+      "kids": [
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14
+        ],
+        "kids": []
+       },
+       {
+        "id": 7,
+        "keys": [
+         16,
+         17
+        ],
+        "kids": []
+       },
+       {
+        "id": 10,
+        "keys": [
+         19,
+         20
+        ],
+        "kids": []
+       }
+      ]
+     }
+    ]
+   },
+   "height": 3
+  },
+  {
+   "op": "delete",
+   "key": 2,
+   "result": true,
+   "path": [
+    9,
+    3,
+    1
+   ],
+   "before": {
+    "id": 9,
+    "keys": [
+     12
+    ],
+    "kids": [
+     {
+      "id": 3,
+      "keys": [
+       5,
+       9
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         2,
+         3,
+         4
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       }
+      ]
+     },
+     {
+      "id": 8,
+      "keys": [
+       15,
+       18
+      ],
+      "kids": [
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14
+        ],
+        "kids": []
+       },
+       {
+        "id": 7,
+        "keys": [
+         16,
+         17
+        ],
+        "kids": []
+       },
+       {
+        "id": 10,
+        "keys": [
+         19,
+         20
+        ],
+        "kids": []
+       }
+      ]
+     }
+    ]
+   },
+   "events": [
+    {
+     "type": "op",
+     "op": "delete",
+     "key": 2,
+     "tree": {
+      "id": 9,
+      "keys": [
+       12
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         5,
+         9
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2,
+           3,
+           4
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         },
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         15,
+         18
+        ],
+        "kids": [
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         },
+         {
+          "id": 10,
+          "keys": [
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 9,
+     "key": 2,
+     "case": null,
+     "tree": {
+      "id": 9,
+      "keys": [
+       12
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         5,
+         9
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2,
+           3,
+           4
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         },
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         15,
+         18
+        ],
+        "kids": [
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         },
+         {
+          "id": 10,
+          "keys": [
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 3,
+     "key": 2,
+     "case": null,
+     "tree": {
+      "id": 9,
+      "keys": [
+       12
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         5,
+         9
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2,
+           3,
+           4
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         },
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         15,
+         18
+        ],
+        "kids": [
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         },
+         {
+          "id": 10,
+          "keys": [
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 1,
+     "key": 2,
+     "case": "found-in-leaf",
+     "tree": {
+      "id": 9,
+      "keys": [
+       12
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         5,
+         9
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           2,
+           3,
+           4
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         },
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         15,
+         18
+        ],
+        "kids": [
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         },
+         {
+          "id": 10,
+          "keys": [
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 9,
+      "keys": [
+       12
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         5,
+         9
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           3,
+           4
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         },
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         15,
+         18
+        ],
+        "kids": [
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         },
+         {
+          "id": 10,
+          "keys": [
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "after": {
+    "id": 9,
+    "keys": [
+     12
+    ],
+    "kids": [
+     {
+      "id": 3,
+      "keys": [
+       5,
+       9
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         3,
+         4
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       }
+      ]
+     },
+     {
+      "id": 8,
+      "keys": [
+       15,
+       18
+      ],
+      "kids": [
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14
+        ],
+        "kids": []
+       },
+       {
+        "id": 7,
+        "keys": [
+         16,
+         17
+        ],
+        "kids": []
+       },
+       {
+        "id": 10,
+        "keys": [
+         19,
+         20
+        ],
+        "kids": []
+       }
+      ]
+     }
+    ]
+   },
+   "height": 3
+  },
+  {
+   "op": "delete",
+   "key": 9,
+   "result": true,
+   "path": [
+    9,
+    3
+   ],
+   "before": {
+    "id": 9,
+    "keys": [
+     12
+    ],
+    "kids": [
+     {
+      "id": 3,
+      "keys": [
+       5,
+       9
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         3,
+         4
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         7,
+         8
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       }
+      ]
+     },
+     {
+      "id": 8,
+      "keys": [
+       15,
+       18
+      ],
+      "kids": [
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14
+        ],
+        "kids": []
+       },
+       {
+        "id": 7,
+        "keys": [
+         16,
+         17
+        ],
+        "kids": []
+       },
+       {
+        "id": 10,
+        "keys": [
+         19,
+         20
+        ],
+        "kids": []
+       }
+      ]
+     }
+    ]
+   },
+   "events": [
+    {
+     "type": "op",
+     "op": "delete",
+     "key": 9,
+     "tree": {
+      "id": 9,
+      "keys": [
+       12
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         5,
+         9
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           3,
+           4
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         },
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         15,
+         18
+        ],
+        "kids": [
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         },
+         {
+          "id": 10,
+          "keys": [
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 9,
+     "key": 9,
+     "case": null,
+     "tree": {
+      "id": 9,
+      "keys": [
+       12
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         5,
+         9
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           3,
+           4
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         },
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         15,
+         18
+        ],
+        "kids": [
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         },
+         {
+          "id": 10,
+          "keys": [
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 3,
+     "key": 9,
+     "case": "found-inside",
+     "tree": {
+      "id": 9,
+      "keys": [
+       12
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         5,
+         9
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           3,
+           4
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         },
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         15,
+         18
+        ],
+        "kids": [
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         },
+         {
+          "id": 10,
+          "keys": [
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 9,
+      "keys": [
+       12
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         5,
+         8
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           3,
+           4
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         },
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         15,
+         18
+        ],
+        "kids": [
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         },
+         {
+          "id": 10,
+          "keys": [
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 4,
+     "key": 8,
+     "case": "found-in-leaf",
+     "tree": {
+      "id": 9,
+      "keys": [
+       12
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         5,
+         8
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           3,
+           4
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7,
+           8
+          ],
+          "kids": []
+         },
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         15,
+         18
+        ],
+        "kids": [
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         },
+         {
+          "id": 10,
+          "keys": [
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 9,
+      "keys": [
+       12
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         5,
+         8
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           3,
+           4
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7
+          ],
+          "kids": []
+         },
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         15,
+         18
+        ],
+        "kids": [
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         },
+         {
+          "id": 10,
+          "keys": [
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "borrow_from_left:start",
+     "parent": 3,
+     "i": 1,
+     "child": 4,
+     "right": null,
+     "tree": {
+      "id": 9,
+      "keys": [
+       12
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         5,
+         8
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           3,
+           4
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           7
+          ],
+          "kids": []
+         },
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         15,
+         18
+        ],
+        "kids": [
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         },
+         {
+          "id": 10,
+          "keys": [
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "borrow_from_left",
+     "parent": 3,
+     "i": 1,
+     "tree": {
+      "id": 9,
+      "keys": [
+       12
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         4,
+         8
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           3
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           5,
+           7
+          ],
+          "kids": []
+         },
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         15,
+         18
+        ],
+        "kids": [
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         },
+         {
+          "id": 10,
+          "keys": [
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "after": {
+    "id": 9,
+    "keys": [
+     12
+    ],
+    "kids": [
+     {
+      "id": 3,
+      "keys": [
+       4,
+       8
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         3
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         5,
+         7
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       }
+      ]
+     },
+     {
+      "id": 8,
+      "keys": [
+       15,
+       18
+      ],
+      "kids": [
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14
+        ],
+        "kids": []
+       },
+       {
+        "id": 7,
+        "keys": [
+         16,
+         17
+        ],
+        "kids": []
+       },
+       {
+        "id": 10,
+        "keys": [
+         19,
+         20
+        ],
+        "kids": []
+       }
+      ]
+     }
+    ]
+   },
+   "height": 3
+  },
+  {
+   "op": "delete",
+   "key": 16,
+   "result": true,
+   "path": [
+    9,
+    8,
+    7
+   ],
+   "before": {
+    "id": 9,
+    "keys": [
+     12
+    ],
+    "kids": [
+     {
+      "id": 3,
+      "keys": [
+       4,
+       8
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         3
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         5,
+         7
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       }
+      ]
+     },
+     {
+      "id": 8,
+      "keys": [
+       15,
+       18
+      ],
+      "kids": [
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14
+        ],
+        "kids": []
+       },
+       {
+        "id": 7,
+        "keys": [
+         16,
+         17
+        ],
+        "kids": []
+       },
+       {
+        "id": 10,
+        "keys": [
+         19,
+         20
+        ],
+        "kids": []
+       }
+      ]
+     }
+    ]
+   },
+   "events": [
+    {
+     "type": "op",
+     "op": "delete",
+     "key": 16,
+     "tree": {
+      "id": 9,
+      "keys": [
+       12
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         4,
+         8
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           3
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           5,
+           7
+          ],
+          "kids": []
+         },
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         15,
+         18
+        ],
+        "kids": [
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         },
+         {
+          "id": 10,
+          "keys": [
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 9,
+     "key": 16,
+     "case": null,
+     "tree": {
+      "id": 9,
+      "keys": [
+       12
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         4,
+         8
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           3
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           5,
+           7
+          ],
+          "kids": []
+         },
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         15,
+         18
+        ],
+        "kids": [
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         },
+         {
+          "id": 10,
+          "keys": [
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 8,
+     "key": 16,
+     "case": null,
+     "tree": {
+      "id": 9,
+      "keys": [
+       12
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         4,
+         8
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           3
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           5,
+           7
+          ],
+          "kids": []
+         },
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         15,
+         18
+        ],
+        "kids": [
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         },
+         {
+          "id": 10,
+          "keys": [
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "visit",
+     "node": 7,
+     "key": 16,
+     "case": "found-in-leaf",
+     "tree": {
+      "id": 9,
+      "keys": [
+       12
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         4,
+         8
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           3
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           5,
+           7
+          ],
+          "kids": []
+         },
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         15,
+         18
+        ],
+        "kids": [
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           16,
+           17
+          ],
+          "kids": []
+         },
+         {
+          "id": 10,
+          "keys": [
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 9,
+      "keys": [
+       12
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         4,
+         8
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           3
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           5,
+           7
+          ],
+          "kids": []
+         },
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         15,
+         18
+        ],
+        "kids": [
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           17
+          ],
+          "kids": []
+         },
+         {
+          "id": 10,
+          "keys": [
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "merge:start",
+     "parent": 8,
+     "i": 0,
+     "child": 6,
+     "right": 7,
+     "tree": {
+      "id": 9,
+      "keys": [
+       12
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         4,
+         8
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           3
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           5,
+           7
+          ],
+          "kids": []
+         },
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         15,
+         18
+        ],
+        "kids": [
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14
+          ],
+          "kids": []
+         },
+         {
+          "id": 7,
+          "keys": [
+           17
+          ],
+          "kids": []
+         },
+         {
+          "id": 10,
+          "keys": [
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "merge",
+     "parent": 8,
+     "i": 0,
+     "tree": {
+      "id": 9,
+      "keys": [
+       12
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         4,
+         8
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           3
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           5,
+           7
+          ],
+          "kids": []
+         },
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         18
+        ],
+        "kids": [
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14,
+           15,
+           17
+          ],
+          "kids": []
+         },
+         {
+          "id": 10,
+          "keys": [
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "merge:start",
+     "parent": 9,
+     "i": 0,
+     "child": 3,
+     "right": 8,
+     "tree": {
+      "id": 9,
+      "keys": [
+       12
+      ],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         4,
+         8
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           3
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           5,
+           7
+          ],
+          "kids": []
+         },
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "keys": [
+         18
+        ],
+        "kids": [
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14,
+           15,
+           17
+          ],
+          "kids": []
+         },
+         {
+          "id": 10,
+          "keys": [
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "merge",
+     "parent": 9,
+     "i": 0,
+     "tree": {
+      "id": 9,
+      "keys": [],
+      "kids": [
+       {
+        "id": 3,
+        "keys": [
+         4,
+         8,
+         12,
+         18
+        ],
+        "kids": [
+         {
+          "id": 1,
+          "keys": [
+           1,
+           3
+          ],
+          "kids": []
+         },
+         {
+          "id": 4,
+          "keys": [
+           5,
+           7
+          ],
+          "kids": []
+         },
+         {
+          "id": 5,
+          "keys": [
+           10,
+           11
+          ],
+          "kids": []
+         },
+         {
+          "id": 6,
+          "keys": [
+           13,
+           14,
+           15,
+           17
+          ],
+          "kids": []
+         },
+         {
+          "id": 10,
+          "keys": [
+           19,
+           20
+          ],
+          "kids": []
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "state",
+     "tree": {
+      "id": 3,
+      "keys": [
+       4,
+       8,
+       12,
+       18
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         3
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         5,
+         7
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       },
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14,
+         15,
+         17
+        ],
+        "kids": []
+       },
+       {
+        "id": 10,
+        "keys": [
+         19,
+         20
+        ],
+        "kids": []
+       }
+      ]
+     }
+    },
+    {
+     "type": "shrink",
+     "old": 9,
+     "new": 3,
+     "tree": {
+      "id": 3,
+      "keys": [
+       4,
+       8,
+       12,
+       18
+      ],
+      "kids": [
+       {
+        "id": 1,
+        "keys": [
+         1,
+         3
+        ],
+        "kids": []
+       },
+       {
+        "id": 4,
+        "keys": [
+         5,
+         7
+        ],
+        "kids": []
+       },
+       {
+        "id": 5,
+        "keys": [
+         10,
+         11
+        ],
+        "kids": []
+       },
+       {
+        "id": 6,
+        "keys": [
+         13,
+         14,
+         15,
+         17
+        ],
+        "kids": []
+       },
+       {
+        "id": 10,
+        "keys": [
+         19,
+         20
+        ],
+        "kids": []
+       }
+      ]
+     }
+    }
+   ],
+   "after": {
+    "id": 3,
+    "keys": [
+     4,
+     8,
+     12,
+     18
+    ],
+    "kids": [
+     {
+      "id": 1,
+      "keys": [
+       1,
+       3
+      ],
+      "kids": []
+     },
+     {
+      "id": 4,
+      "keys": [
+       5,
+       7
+      ],
+      "kids": []
+     },
+     {
+      "id": 5,
+      "keys": [
+       10,
+       11
+      ],
+      "kids": []
+     },
+     {
+      "id": 6,
+      "keys": [
+       13,
+       14,
+       15,
+       17
+      ],
+      "kids": []
+     },
+     {
+      "id": 10,
+      "keys": [
+       19,
+       20
+      ],
+      "kids": []
+     }
+    ]
+   },
+   "height": 2
+  }
+ ]
+}

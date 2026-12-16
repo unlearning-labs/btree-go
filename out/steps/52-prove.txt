@@ -1,0 +1,9 @@
+bottom-up, order 3: 12000 steps, every rule held
+bottom-up, order 4: 12000 steps, every rule held
+bottom-up, order 5: 12000 steps, every rule held
+bottom-up, order 6: 12000 steps, every rule held
+bottom-up, order 7: 12000 steps, every rule held
+textbook,  t = 2: 12000 steps, every rule held
+textbook,  t = 3: 12000 steps, every rule held
+textbook,  t = 4: 12000 steps, every rule held
+total: 96000 random steps

@@ -1,0 +1,6 @@
+root keys: [15 30 45]
+root doors: 4
+root is a leaf: false
+first leaf: [5 10]
+first leaf is a leaf: true
+the whole tree: [15 30 45]{[5 10] [20 22 24 25] [35 40] [50 60 70 80]}

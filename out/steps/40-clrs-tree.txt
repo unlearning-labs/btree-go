@@ -1,0 +1,2 @@
+bottom-up, order 5: 2 to 4 keys a tray
+textbook,  t = 3:   2 to 5 keys a tray

@@ -1,0 +1,4 @@
+BinarySearch([15 30 45], 22) -> 1 false
+BinarySearch([15 30 45], 15) -> 0 true
+BinarySearch([15 30 45], 5) -> 0 false
+BinarySearch([15 30 45], 50) -> 3 false

@@ -1,0 +1,42 @@
+{
+ "name": "heights",
+ "order": 5,
+ "rows": [
+  {
+   "n": 7,
+   "bst_sorted": 7,
+   "btree_sorted": 2,
+   "bst_random": 5,
+   "btree_random": 2
+  },
+  {
+   "n": 20,
+   "bst_sorted": 20,
+   "btree_sorted": 3,
+   "bst_random": 9,
+   "btree_random": 3
+  },
+  {
+   "n": 100,
+   "bst_sorted": 100,
+   "btree_sorted": 4,
+   "bst_random": 12,
+   "btree_random": 4
+  },
+  {
+   "n": 1000,
+   "bst_sorted": 1000,
+   "btree_sorted": 6,
+   "bst_random": 21,
+   "btree_random": 6
+  },
+  {
+   "n": 10000,
+   "bst_sorted": 10000,
+   "btree_sorted": 8,
+   "bst_random": 29,
+   "btree_random": 7
+  }
+ ],
+ "seed": 42
+}
