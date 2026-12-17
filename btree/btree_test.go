@@ -1,6 +1,7 @@
 package btree
 
 import (
+	"math"
 	"math/rand/v2"
 	"slices"
 	"testing"
@@ -130,5 +131,24 @@ func TestCheckCatchesBreaks(t *testing.T) {
 	}
 	if slices.Equal(tree.Keys(), first15) {
 		t.Fatal("keys unchanged")
+	}
+}
+
+// The smallest and biggest int are keys like any other: the referee
+// must not use them as "no limit".
+func TestCheckExtremeKeys(t *testing.T) {
+	keys := []int{math.MinInt, math.MaxInt, 0, -1, 1, math.MinInt + 1,
+		math.MaxInt - 1}
+	for _, tree := range []Tree{New(5), NewCLRS(2)} {
+		for _, k := range keys {
+			tree.Insert(k)
+			if _, err := tree.Check(); err != nil {
+				t.Fatalf("%T after insert %d: %v", tree, k, err)
+			}
+		}
+		want := slices.Sorted(slices.Values(keys))
+		if !slices.Equal(tree.Keys(), want) {
+			t.Fatalf("%T keys: %v", tree, tree.Keys())
+		}
 	}
 }

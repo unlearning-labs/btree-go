@@ -22,6 +22,25 @@ go run ./cmd/wide             # a million keys: plain tree vs B-trees
 cd steps/29-insert && go run .   # any step on its own
 ```
 
+## Following along
+
+The video comes in two parts. **Part 1** (chapters 1 to 5) builds a complete B-tree: search, insert and delete.
+It ends with an exercise, `steps/39a-part1-exercise` (insert 1 to 10, then delete 4, 5 and 6: draw each tree
+first, then run it to check). **Part 2** (chapters 6 to 8) is the advanced extra: the CLRS textbook version, the
+random tests, and a B+ tree.
+
+Every code screen says, in its tab bar, which file it shows, what to do (`NEW FILE`, `ADD func x`,
+`REPLACE func x`, `REPLACE main.go`, or `CHECKPOINT`), and the step folder that holds exactly that code. Every
+terminal names its step folder too. Run a step from inside its folder:
+
+```bash
+cd steps/29-insert
+go run .
+```
+
+**Stuck?** If your code stops compiling and you can't see why, copy that step's folder from this repo and carry on
+from there. Each folder is a complete module, so it runs on its own.
+
 A note on the animations: the trays on screen were recorded from the Python version of this course, which uses
 exactly the same algorithms. `btree/replay_test.go` replays every one of those operations in Go and checks that Go
 builds the same tree, and gives the same answer, after every step.

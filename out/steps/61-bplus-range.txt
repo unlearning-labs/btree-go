@@ -1,5 +1,5 @@
 B+ tree, 20 to 45: 20 22 24 25 30 35 40 45
-  2 signpost trays down, then 4 leaves along the chain
+  2 signpost trays down, then 5 leaves along the chain
 B-tree,  20 to 45: 20 22 24 25 30 35 40 45
   5 tray visits: [15 30 45] [20 22 24 25] [15 30 45] [35 40] [15 30 45]
-1 to 100, 20 to 60: B+ tree 3 down + 21 leaves, B-tree 45 tray visits
+1 to 100, 20 to 60: B+ tree 3 down + 22 leaves, B-tree 45 tray visits

@@ -3,4 +3,4 @@
     clrs_test.go:13: after:  [30]{[10 20] [40 50]}
 --- PASS: TestSplitChild (0.00s)
 PASS
-ok  	github.com/unlearning-labs/btree-go/btree	0.005s
+ok  	github.com/unlearning-labs/btree-go/btree	0.004s

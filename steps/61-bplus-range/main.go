@@ -30,7 +30,7 @@ func walk(n *btree.Node, lo, hi int, trail *[][]int) []int {
 }
 
 // bplusWalk counts the trays a B+ range reads: signposts down,
-// then leaves along the chain.
+// then leaves along the chain, up to the one with a key past hi.
 func bplusWalk(tree *btree.BPlusTree, lo, hi int) (int, int) {
 	down, node := 0, tree.Root
 	for {
@@ -45,8 +45,11 @@ func bplusWalk(tree *btree.BPlusTree, lo, hi int) (int, int) {
 		down, node = down+1, inner.Children[i]
 	}
 	leaves := 0
-	for leaf := node.(*btree.Leaf); leaf != nil && leaf.Keys[0] <= hi; leaf = leaf.Next {
-		leaves++
+	for leaf := node.(*btree.Leaf); leaf != nil; leaf = leaf.Next {
+		leaves++ // Range reads this leaf
+		if leaf.Keys[len(leaf.Keys)-1] > hi {
+			break // a key past hi: Range stops in this leaf
+		}
 	}
 	return down, leaves
 }
